@@ -171,7 +171,7 @@ Bluesky: [@jonkeegan.com](https://jonkeegan.com)
 - Use reverse image search (Google, Bing, Yandex).  
 - Check for stock images or repeated profile pictures.  
 - Use facial recognition ([PimEyes](https://pimeyes.com), [Search4Faces](https://search4faces.com/en/)).  
-- Extract metadata from images ([EXIF Data](http://exifdata.com)).  
+- Extract metadata from images ([EXIF Data](http://exifdata.com)); inspect EXIF, GPS, XMP, and IPTC fields locally with [Metadata Viewer](https://metadataremover.ai/metadata-viewer).
 - Use forensic tools to detect AI-generated content ([WeVerify](https://weverify.eu), [Forensically](https://29a.ch/photo-forensics/)).
 
 ### 📄 Documents  
